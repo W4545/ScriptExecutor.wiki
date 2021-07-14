@@ -10,7 +10,7 @@ Set `verbose` to true to enable detailed feedback in the console and player when
 ## Script Configurations
 Configurations are specified in the `Scripts` section of the config file. An example configuration is below:
 ```YAML
-Scripts:
+scripts:
   hello:
     commands: [java, --version]
     default:
