@@ -1,0 +1,1 @@
+Automation is currently in beta. While considered feature-complete, implementation and config files are less stable. For now, please use the commands in-game to create automated scripts.
