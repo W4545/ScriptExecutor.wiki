@@ -22,7 +22,7 @@ scripts:
         logFile: true
 ```
 
-`hello` is the name of the script. Inside the script, there are a number of options that can be specified. The only required option is `commands`. The `commands` option is where you specify the command/script to execute. An example of executing a script: `commands: [sh, test.sh]`. A detailed list of the available configuration options can be found [here](#Configuration Options). 
+`hello` is the name of the script. Inside the script, there are a number of options that can be specified. The only required option is `commands`. The `commands` option is where you specify the command/script to execute. An example of executing a script: `commands: [sh, test.sh]`. A detailed list of the available configuration options can be found [[here|Configuration Options]]. 
 
 ### Configuration Structure
 Scripts have the following structure:
