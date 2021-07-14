@@ -32,6 +32,8 @@ Scripts have the following structure:
 | default      | A section containing default configuration options to be set for all configuration schemes      | Optional |
 | configurations   | Defines configuration schemes that can be executed.       | Optional |
 
-
-## Configuration Options
-
+## Configuration Schemes
+Schemes give users various profiles to use when executing scripts. Configuration options are applied in the following order: 
+1. [Root defaults node](#defaults-node)
+2. Script defaults node
+3. Configuration scheme node
