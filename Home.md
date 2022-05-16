@@ -3,3 +3,4 @@ Welcome to the ScriptExecutor wiki! The wiki is currently a work-in-progress. Be
 
 - [[Config]]
   - [[Configuration Options]]
+- [[Automation]]
